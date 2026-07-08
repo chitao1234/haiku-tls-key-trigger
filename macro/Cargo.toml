@@ -1,0 +1,9 @@
+[package]
+name = "tls_bomb_macro"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+
+[lib]
+proc-macro = true
+

@@ -1,0 +1,4 @@
+[workspace]
+members = ["macro", "trigger"]
+resolver = "2"
+

@@ -1,0 +1,8 @@
+[package]
+name = "trigger"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tls_bomb_macro = { path = "../macro" }
+
